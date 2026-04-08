@@ -32,6 +32,12 @@ Once Python is installed, open your terminal (Command Prompt, PowerShell, or Ter
 pip install -r requirements.txt
 ```
 
+OR
+
+```bash
+python -m pip install -r requirements.txt
+``` 
+
 ### 3. Run the AI Agent 🧠
 
 Once the dependencies are installed, you can watch the AI learn and get better over time!
