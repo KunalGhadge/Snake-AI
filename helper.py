@@ -16,4 +16,6 @@ def plot(scores, mean_scores):
     plt.text(len(scores)-1, scores[-1], str(scores[-1]))
     plt.text(len(mean_scores)-1, mean_scores[-1], str(mean_scores[-1]))
     plt.show(block=False)
-    plt.pause(.1)
+    plt.pause(.001)
+    # Alternatively could use plt.gcf().canvas.flush_events() 
+    # to avoid the PyEval_RestoreThread crash caused by Tkinter event loop in plt.pause
