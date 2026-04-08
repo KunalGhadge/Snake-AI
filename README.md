@@ -13,7 +13,6 @@ This project implements an autonomous AI agent that learns how to play the class
 
 As the AI plays, it learns through trial and error—being rewarded for eating the food and penalized for hitting the walls or itself.
 
-This is based on the fantastic [Python Reinforcement Learning Tutorial series](https://www.youtube.com/playlist?list=PLqnslRFeH2UrDh7vUmJ60YrmWd64mTTKV).
 
 ## 🚀 Getting Started
 
